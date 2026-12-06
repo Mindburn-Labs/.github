@@ -8,14 +8,14 @@ The totals below summarize the checked-in [repository manifest](repo-manifest.ya
 Use the [inventory drift check](#inventory-drift) to compare it with GitHub.
 
 <!-- BEGIN GENERATED REPOSITORY INVENTORY -->
-49 repositories: 49 active, 0 archived; 8 public, 39 private, 2 internal.
+49 repositories: 49 unarchived on GitHub, 0 archived; 8 public, 39 private, 2 internal.
 
 Public repositories: `.github`, `cycleseal`, `distillscan`, `gatescan`, `helm-agent-integrations`, `helm-ai-kernel`, `homebrew-tap`, `platform-actions`.
 
 Internal repositories: `docs_for_team`, `tg-knowledge-scraper`.
 <!-- END GENERATED REPOSITORY INVENTORY -->
 
-- Production release readiness is tracked in `integration-mindburn-platform/manifests/release-candidate.yaml`.
+- The retained staging-candidate manifest in `integration-mindburn-platform` supplies the validator inputs for that release train. Current desired state belongs to `gitops-platform`. Verify deployment against the target environment.
 - Final-state evidence is tracked in `integration-mindburn-platform/manifests/final-state-evidence.yaml`.
 
 ## Source Truth
@@ -45,7 +45,7 @@ ruby scripts/generate-repo-inventory.rb --check --github-json readback.json
 - Derive summary and count blocks with `ruby scripts/generate-repo-inventory.rb --write`. `make check` rejects summary or README drift.
 - Include `--docs-root <docs-checkout>` to regenerate and check topology and the current estate-plan inventory blocks.
 - Historical survey tables retain their original counts.
-- Do not mark production released in org docs. Production status belongs in the integration release manifest and GitOps evidence.
+- Do not mark production released in org docs. Use the applicable release evidence, GitOps revision and environment readback for production status.
 - Do not use floating tags or mutable image references in production release evidence.
 - Keep the organization profile factual, compact, and free of release claims that belong to source or GitOps repos.
 - Keep retired org slugs out of tracked org-repository source; `make lint` runs the recurrence guard.

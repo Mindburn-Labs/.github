@@ -2,14 +2,14 @@ aliases: {}
 
 manifest_only:
   app-helm-admin:
-    reason: active HELM operator-review dashboard is not checked out in the canonical workspace
+    reason: operator-review dashboard checkout is optional for the inventory check
     owner: repo-maintainers
     expires: 2026-08-21
   helm-rollout-evidence:
-    reason: release evidence repo not checked out locally
+    reason: release evidence checkout is optional for the inventory check
     owner: release-platform
     expires: 2026-07-15
   tempora:
-    reason: active Tempora repository is maintained outside the canonical Mindburn polyrepo workspace
+    reason: independent application checkout is optional for the inventory check
     owner: repo-maintainers
     expires: 2026-09-06

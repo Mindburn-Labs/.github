@@ -62,7 +62,7 @@ module RepoInventory
     format_names = ->(names) { names.empty? ? "none" : names.map { |name| "`#{name}`" }.join(", ") }
     [
       BEGIN_MARKER,
-      "#{summary.fetch('total_repositories')} repositories: #{summary.fetch('active_repositories')} active, #{summary.fetch('archived_repositories').length} archived; #{public_names.length} public, #{private_count} private, #{internal_names.length} internal.",
+      "#{summary.fetch('total_repositories')} repositories: #{summary.fetch('active_repositories')} unarchived on GitHub, #{summary.fetch('archived_repositories').length} archived; #{public_names.length} public, #{private_count} private, #{internal_names.length} internal.",
       "",
       "Public repositories: #{format_names.call(public_names)}.",
       "",
