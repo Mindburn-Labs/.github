@@ -173,12 +173,12 @@ module HelmEcosystemMapMarkdown
       [
         ["GitHub organization", "`#{state.fetch(:manifest).fetch("organization")}`"],
         ["Total repositories", "`#{manifest_summary.fetch("total_repositories")}`"],
-        ["Active repositories", "`#{manifest_summary.fetch("active_repositories")}`"],
-        ["Archived repositories", Array(manifest_summary.fetch("archived_repositories")).empty? ? "none" : Array(manifest_summary.fetch("archived_repositories")).map { |name| "`#{name}`" }.join(", ")],
+        ["Unarchived on GitHub", "`#{manifest_summary.fetch("active_repositories")}`"],
+        ["Archived on GitHub", Array(manifest_summary.fetch("archived_repositories")).empty? ? "none" : Array(manifest_summary.fetch("archived_repositories")).map { |name| "`#{name}`" }.join(", ")],
         ["Deleted repositories", Array(manifest_summary.fetch("deleted_repositories", [])).empty? ? "none" : Array(manifest_summary.fetch("deleted_repositories")).map { |name| "`#{name}`" }.join(", ")],
-        ["Production release status", "`#{manifest_summary.fetch("production_release_status")}`"],
-        ["Production release source", "`#{manifest_summary.fetch("production_release_source")}`"],
-        ["Production release evidence", "`#{manifest_summary.fetch("production_release_evidence")}`"]
+        ["Inventory record of the release train", "`#{manifest_summary.fetch("production_release_status")}`"],
+        ["Retained release-candidate contract", "`#{manifest_summary.fetch("production_release_source")}`"],
+        ["Release-train evidence record", "`#{manifest_summary.fetch("production_release_evidence")}`"]
       ]
     )
     lines << ""
@@ -226,14 +226,14 @@ module HelmEcosystemMapMarkdown
     lines.concat markdown_table(
       ["If you are working on...", "Start here"],
       [
-        ["HELM product strategy, Company Builder, Company OS, Network, or pilot roles (canon §6.1.2: MS Realty and IronWrap — blueprint tracks; Tempora — arms-length evidence source)", "strategy canon `docs/ai/mindburn-labs-vision-paper.md` (v1.1; the former AI-2027 strategy and its 2026-07-24 extension are superseded — see their banners), then `docs/architecture/source-truth.md`"],
+        ["HELM strategy, Company Builder, Company OS, Network or pilot roles", "`docs/ai/mindburn-labs-vision-paper.md` for current strategy and `docs/architecture/source-truth.md` for evidence and ownership"],
         ["Kernel verdicts, receipts, EvidencePacks, conformance", "`helm-ai-kernel`"],
         ['HELM AI OS (legacy name "Paid HELM AI Enterprise") backend/product logic', "`helm-ai-enterprise`, then `svc-helm-control-plane`"],
         ["Console UX", "`app-helm-console`; backend truth from `svc-helm-control-plane`"],
         ["Public docs", "`app-helm-docs`; source content and claims remain governed by their owning repos"],
         ["Public marketing site", "`app-mindburn-web`; public claims remain evidence-gated"],
         ["Connector contracts or packs", "`helm-ai-enterprise`, `contracts-catalog`, `svc-helm-certification`, `integration-helm`"],
-        ["Production release state", "`integration-mindburn-platform`, `gitops-apps`, `gitops-platform`"],
+        ["Production release state", "Use the applicable release and environment readback. `gitops-platform` owns desired state. `integration-mindburn-platform` retains the release-train validator contract."],
         ["Infrastructure/server access", "`mindburn-infra`, `docs_for_team`"],
         ["Agent substrate/RLM support", "`platform-agent-substrate`, `svc-agent-sandbox-runner`"]
       ]

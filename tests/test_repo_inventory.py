@@ -55,7 +55,7 @@ class InventoryTests(unittest.TestCase):
             self.assertIn("production_promotion_allowed: false", manifest)
             self.assertIn("retired", manifest)
             readme = (root / "README.md").read_text()
-            self.assertIn("3 repositories: 2 active, 1 archived; 1 public, 1 private, 1 internal.", readme)
+            self.assertIn("3 repositories: 2 unarchived on GitHub, 1 archived; 1 public, 1 private, 1 internal.", readme)
             self.assertTrue(readme.startswith("Before\n") and readme.endswith("After\n"))
             self.assertEqual(self.run_inventory(root, "--check").returncode, 0)
             self.assertEqual(self.run_inventory(root, "--write").returncode, 0)
