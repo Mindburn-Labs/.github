@@ -41,9 +41,7 @@ inventory_summary:
   - helm-ai-kernel
   - homebrew-tap
   - platform-actions
-  internal_repositories:
-  - docs_for_team
-  - tg-knowledge-scraper
+  internal_repositories: []
   production_release_status: not_released
   production_release_source: integration-mindburn-platform/manifests/release-candidate.yaml
   production_release_evidence: integration-mindburn-platform/manifests/final-state-evidence.yaml
@@ -97,7 +95,7 @@ repositories:
   archived: false
   updated_at: '2026-07-02T00:35:10Z'
 - name: docs_for_team
-  visibility: internal
+  visibility: private
   archived: false
   updated_at: '2026-07-21T13:38:57Z'
 - name: factoryhub
@@ -238,6 +236,6 @@ repositories:
   archived: false
   updated_at: '2026-08-05T18:21:22Z'
 - name: tg-knowledge-scraper
-  visibility: internal
+  visibility: private
   archived: false
   updated_at: '2026-07-17T23:29:00Z'
