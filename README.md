@@ -8,11 +8,11 @@ The totals below summarize the checked-in [repository manifest](repo-manifest.ya
 Use the [inventory drift check](#inventory-drift) to compare it with GitHub.
 
 <!-- BEGIN GENERATED REPOSITORY INVENTORY -->
-49 repositories: 49 unarchived on GitHub, 0 archived; 8 public, 39 private, 2 internal.
+49 repositories: 49 unarchived on GitHub, 0 archived; 8 public, 41 private, 0 internal.
 
 Public repositories: `.github`, `cycleseal`, `distillscan`, `gatescan`, `helm-agent-integrations`, `helm-ai-kernel`, `homebrew-tap`, `platform-actions`.
 
-Internal repositories: `docs_for_team`, `tg-knowledge-scraper`.
+Internal repositories: none.
 <!-- END GENERATED REPOSITORY INVENTORY -->
 
 - The retained staging-candidate manifest in `integration-mindburn-platform` supplies the validator inputs for that release train. Current desired state belongs to `gitops-platform`. Verify deployment against the target environment.
