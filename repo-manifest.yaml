@@ -12,9 +12,12 @@ source_truth_priority:
 - runbooks_and_architecture_docs
 - org_inventory
 inventory_summary:
-  total_repositories: 49
-  active_repositories: 49
-  archived_repositories: []
+  total_repositories: 53
+  active_repositories: 50
+  archived_repositories:
+  - gitops-apps
+  - infra-live
+  - platform-terraform-modules
   deleted_repositories:
   - app-docs-platform
   - platform-design-system
@@ -109,7 +112,7 @@ repositories:
   archived: false
 - name: gitops-apps
   visibility: private
-  archived: false
+  archived: true
   updated_at: '2026-07-21T00:38:28Z'
 - name: gitops-platform
   visibility: private
@@ -127,6 +130,18 @@ repositories:
   visibility: public
   archived: false
   updated_at: '2026-07-21T12:32:45Z'
+- name: helm-cutover
+  visibility: private
+  archived: false
+- name: helm-cutover-alias-recovery-legacy-sandbox
+  visibility: private
+  archived: false
+- name: helm-cutover-alias-recovery-prepared-sandbox
+  visibility: private
+  archived: false
+- name: helm-cutover-controls-sandbox
+  visibility: private
+  archived: false
 - name: helm-desktop
   visibility: private
   archived: false
@@ -158,7 +173,7 @@ repositories:
   updated_at: '2026-07-21T12:53:42Z'
 - name: infra-live
   visibility: private
-  archived: false
+  archived: true
   updated_at: '2026-07-21T12:52:08Z'
 - name: infra-networking
   visibility: private
@@ -209,7 +224,7 @@ repositories:
   updated_at: '2026-07-21T12:54:28Z'
 - name: platform-terraform-modules
   visibility: private
-  archived: false
+  archived: true
   updated_at: '2026-07-21T12:54:00Z'
 - name: svc-agent-sandbox-runner
   visibility: private
