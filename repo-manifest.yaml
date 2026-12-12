@@ -13,9 +13,12 @@ source_truth_priority:
 - org_inventory
 inventory_summary:
   total_repositories: 53
-  active_repositories: 50
+  active_repositories: 47
   archived_repositories:
   - gitops-apps
+  - helm-cutover-alias-recovery-legacy-sandbox
+  - helm-cutover-alias-recovery-prepared-sandbox
+  - helm-cutover-controls-sandbox
   - infra-live
   - platform-terraform-modules
   deleted_repositories:
@@ -135,13 +138,13 @@ repositories:
   archived: false
 - name: helm-cutover-alias-recovery-legacy-sandbox
   visibility: private
-  archived: false
+  archived: true
 - name: helm-cutover-alias-recovery-prepared-sandbox
   visibility: private
-  archived: false
+  archived: true
 - name: helm-cutover-controls-sandbox
   visibility: private
-  archived: false
+  archived: true
 - name: helm-desktop
   visibility: private
   archived: false
