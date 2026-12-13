@@ -42,6 +42,7 @@ inventory_summary:
   - ".github"
   - cycleseal
   - distillscan
+  - factory-protocol-spec
   - gatescan
   - helm-agent-integrations
   - helm-ai-kernel
@@ -104,10 +105,10 @@ repositories:
   visibility: private
   archived: false
   updated_at: '2026-07-21T13:38:57Z'
-- name: factoryhub
-  visibility: private
+- name: factory-protocol-spec
+  visibility: public
   archived: false
-- name: factoryhub2
+- name: factoryhub
   visibility: private
   archived: false
 - name: gatescan

@@ -9,7 +9,7 @@ module HelmEcosystemMapMarkdown
       "GitHub Metadata"
     when "app-helm-console", "app-helm-docs", "app-mindburn-web"
       "Frontend / User Surfaces"
-    when "factoryhub", "factoryhub2"
+    when "factoryhub"
       "Factory Hub"
     when "app-docs-platform", "platform-design-system"
       "Archived UI / Design"
@@ -19,7 +19,7 @@ module HelmEcosystemMapMarkdown
       "HELM Core / Product"
     when /^svc-/
       "Backend / Runtime Services"
-    when "contracts-catalog"
+    when "contracts-catalog", "factory-protocol-spec"
       "Contracts / Schemas"
     when /^integration-/
       "Integration / Evaluation / Release Evidence"
