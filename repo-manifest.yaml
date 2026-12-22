@@ -12,8 +12,8 @@ source_truth_priority:
 - runbooks_and_architecture_docs
 - org_inventory
 inventory_summary:
-  total_repositories: 53
-  active_repositories: 47
+  total_repositories: 52
+  active_repositories: 46
   archived_repositories:
   - gitops-apps
   - helm-cutover-alias-recovery-legacy-sandbox
@@ -195,9 +195,6 @@ repositories:
   visibility: private
   archived: false
   updated_at: '2026-07-21T12:59:00Z'
-- name: mindburn-brokerage
-  visibility: private
-  archived: false
 - name: mindburn-infra
   visibility: private
   archived: false
