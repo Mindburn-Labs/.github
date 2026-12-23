@@ -18,9 +18,7 @@ MANIFEST_LOCAL_POLICY_PATH = File.join(REPO_ROOT, "manifest-local-policy.yaml")
 COMPATIBILITY_POLICY_PATH = File.join(REPO_ROOT, "local-compatibility-policy.yaml")
 ESTATE_INVENTORY_PATH = File.join(WORKSPACE_ROOT, "production-readiness", "estate", "estate-inventory.json")
 MIGRATION_INDEX_PATH = File.join(WORKSPACE_ROOT, "production-readiness", "estate", "migration-index.json")
-TEAM_DOC_PATH = File.join(WORKSPACE_ROOT, "docs_for_team", "docs", "onboarding", "helm-ecosystem-directory-map.md")
 ROOT_DOC_PATH = File.join(WORKSPACE_ROOT, "docs", "architecture", "helm-ecosystem-directory-map.md")
-HANDBOOK_DOC_PATH = File.join(WORKSPACE_ROOT, "docs-engineering-handbook", "docs", "architecture", "helm-ecosystem-directory-map.md")
 
 OPTIONS = {
   write: false,
@@ -41,7 +39,7 @@ OptionParser.new do |parser|
   parser.on("--output PATH", "Limit generated output to this path (repeatable)") { |path| (options[:outputs] ||= []) << File.expand_path(path) }
   parser.on("--legacy-snapshots", "Include capture-only local classification and migration snapshots; both must exist") { options[:legacy] = true }
 end.parse!
-output_paths = options.fetch(:outputs, [TEAM_DOC_PATH, ROOT_DOC_PATH, HANDBOOK_DOC_PATH])
+output_paths = options.fetch(:outputs, [ROOT_DOC_PATH])
 
 if !options[:write] && !options[:check] && !options[:json]
   warn usage

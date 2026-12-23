@@ -221,7 +221,7 @@ module HelmEcosystemMapMarkdown
     lines << ""
     lines << "## Where To Start By Task"
     lines << ""
-    lines << "This section is a routing aid, not source truth. See [[helm-task-routing]] for the shareable task-first version."
+    lines << "This section is a routing aid, not source truth."
     lines << ""
     lines.concat markdown_table(
       ["If you are working on...", "Start here"],
@@ -234,14 +234,13 @@ module HelmEcosystemMapMarkdown
         ["Public marketing site", "`app-mindburn-web`; public claims remain evidence-gated"],
         ["Connector contracts or packs", "`helm-ai-enterprise`, `contracts-catalog`, `svc-helm-certification`, `integration-helm`"],
         ["Production release state", "Use the applicable release and environment readback. `gitops-platform` owns desired state. `integration-mindburn-platform` retains the release-train validator contract."],
-        ["Infrastructure/server access", "`mindburn-infra`, `docs_for_team`"],
+        ["Infrastructure/server access", "`mindburn-infra`, `docs/team/`"],
         ["Agent substrate/RLM support", "`platform-agent-substrate`, `svc-agent-sandbox-runner`"]
       ]
     )
     lines << ""
     lines << "## Obsidian Links"
     lines << ""
-    lines << "- [[helm-task-routing]]"
     lines << "- [[repo-topology]]"
     lines << "- [[source-truth]]"
     lines << "- [[production-state]]"

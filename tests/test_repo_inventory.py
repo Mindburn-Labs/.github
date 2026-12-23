@@ -121,8 +121,6 @@ class InventoryTests(unittest.TestCase):
             self.assertIn("Local classification and migration snapshots were not supplied", text)
             self.assertIn("no migration inventory is asserted", text)
             self.assertNotIn(".github-repo", text)
-            self.assertFalse((root / "docs_for_team").exists())
-            self.assertFalse((root / "docs-engineering-handbook").exists())
             result = subprocess.run([*command, "--check", "--legacy-snapshots"], env=env, text=True, capture_output=True)
             self.assertNotEqual(result.returncode, 0)
 

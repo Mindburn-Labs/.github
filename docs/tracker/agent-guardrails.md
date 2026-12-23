@@ -9,8 +9,7 @@ approvals, customers, or production state.
 GitHub has no workspace-level AI settings, Asks, or Customer Requests objects to
 configure. These guardrails live in the instructions agents read:
 `AGENTS.md` and `CLAUDE.md` at the workspace root,
-`TRACKER.md` in `Mindburn-Labs/docs_for_team`, and
-`agents/issue-tracker.md` in `Mindburn-Labs/docs`.
+`team/TRACKER.md` and `agents/issue-tracker.md` in `Mindburn-Labs/docs`.
 
 ## Agent Instructions
 
