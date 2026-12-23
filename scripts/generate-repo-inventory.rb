@@ -109,7 +109,6 @@ module RepoInventory
       targets.concat(%w[
         architecture/repo-topology.md
         plans/2026-09-29-estate-structure-and-migration.md
-        architecture/helm-workspace-on-bb/REPO-CONSOLIDATION.md
       ].map { |path| File.join(options[:docs], path) })
     end
     # Validate every target before writing anything.

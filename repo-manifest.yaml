@@ -13,10 +13,12 @@ source_truth_priority:
 - org_inventory
 inventory_summary:
   total_repositories: 46
-  active_repositories: 32
+  active_repositories: 30
   archived_repositories:
   - cycleseal
   - distillscan
+  - docs-engineering-handbook
+  - docs_for_team
   - helm-desktop
   - helm-g0-t52-sandbox
   - helm-skills
@@ -107,11 +109,11 @@ repositories:
   updated_at: '2026-07-21T13:37:12Z'
 - name: docs-engineering-handbook
   visibility: private
-  archived: false
+  archived: true
   updated_at: '2026-07-02T00:35:10Z'
 - name: docs_for_team
   visibility: private
-  archived: false
+  archived: true
   updated_at: '2026-07-21T13:38:57Z'
 - name: factory-protocol-spec
   visibility: public
