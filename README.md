@@ -8,7 +8,7 @@ The totals below summarize the checked-in [repository manifest](repo-manifest.ya
 Use the [inventory drift check](#inventory-drift) to compare it with GitHub.
 
 <!-- BEGIN GENERATED REPOSITORY INVENTORY -->
-46 repositories: 46 unarchived on GitHub, 0 archived; 9 public, 37 private, 0 internal.
+46 repositories: 32 unarchived on GitHub, 14 archived; 9 public, 37 private, 0 internal.
 
 Public repositories: `.github`, `cycleseal`, `distillscan`, `factory-protocol-spec`, `gatescan`, `helm-agent-integrations`, `helm-ai-kernel`, `homebrew-tap`, `platform-actions`.
 
