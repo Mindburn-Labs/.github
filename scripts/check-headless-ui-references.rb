@@ -82,11 +82,6 @@ allowed_by_repo = {
     %r{\Ascripts/test-release-manifest-validator\.rb\z},
     %r{\Ascripts/validate-release-manifest\.rb\z}
   ],
-  "dev-orchestration" => [
-    %r{\Aestate-control-plane/production-readiness/estate/.*proof.*},
-    %r{\Aestate-control-plane/production-readiness/estate/rlm-handoff-.*},
-    %r{\Aestate-control-plane/production-readiness/estate/estate-scorecard\.md\z}
-  ]
 }.freeze
 
 def allowed_path?(repo_name, path, allowed_global, allowed_by_repo)
