@@ -12,4 +12,5 @@ account details and internal plans out of it.
   manifests, those win.
 - Protected paths: `profile/README.md`, `repo-manifest.yaml` and
   `.github/workflows/**`.
-- Merge only on a green `ci / gate`.
+- Merge only on a green `ci / gate`. Never bypass a check, force-push or delete `main`,
+  or demote, suspend or restrict an organization owner.
