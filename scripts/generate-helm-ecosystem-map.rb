@@ -59,7 +59,7 @@ end
 def read_json(path, required: true)
   if !File.exist?(path)
     hint = if path == MIGRATION_INDEX_PATH
-             " The retired root inventory script produced this legacy snapshot; current ecp reports do not replace it."
+             " The retired root inventory script produced this legacy snapshot."
            elsif path == ESTATE_INVENTORY_PATH
              " Run from a full Mindburn workspace checkout, not a repo-only checkout."
            else

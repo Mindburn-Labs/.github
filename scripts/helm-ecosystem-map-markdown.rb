@@ -163,7 +163,7 @@ module HelmEcosystemMapMarkdown
     lines << if state.fetch(:legacy_snapshots)
                "Local classification and migration rows below are legacy capture evidence supplied with `--legacy-snapshots`; they do not describe current workstation state."
              else
-               "Local classification and migration snapshots were not supplied. Their absence is not evidence of an empty workstation or no migrations. Current read-only checks are owned by `dev-orchestration/estate-control-plane/bin/ecp`; `ecp` does not generate those legacy snapshots."
+               "Local classification and migration snapshots were not supplied. Their absence is not evidence of an empty workstation or no migrations."
              end
     lines << ""
     lines << "## Current Manifest Truth"
@@ -203,7 +203,7 @@ module HelmEcosystemMapMarkdown
     lines << ""
     lines << "This committed map does not enumerate local-only directories, generated caches, or task worktrees. They change per machine and per task, so recording them here would make workstation state look like repository topology."
     lines << ""
-    lines << "For current local checkout findings, run `ruby dev-orchestration/estate-control-plane/bin/ecp check --root <workspace>`. An existing `production-readiness/estate/estate-inventory.json` is legacy capture evidence only; current `ecp` does not generate it. Neither artifact changes manifest repository truth."
+    lines << "An existing `production-readiness/estate/estate-inventory.json` is legacy capture evidence only. It does not change manifest repository truth."
     lines << ""
     lines << "## Compatibility Directory Policy"
     lines << ""
@@ -245,7 +245,6 @@ module HelmEcosystemMapMarkdown
     lines << "- [[source-truth]]"
     lines << "- [[production-state]]"
     lines << "- [[helm-connector-pack-integration]]"
-    lines << "- [[2026-estate-control-plane]]"
     lines << ""
     lines << "## Maintenance"
     lines << ""
