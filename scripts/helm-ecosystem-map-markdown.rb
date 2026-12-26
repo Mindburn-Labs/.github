@@ -226,7 +226,7 @@ module HelmEcosystemMapMarkdown
     lines.concat markdown_table(
       ["If you are working on...", "Start here"],
       [
-        ["HELM strategy, Company Builder, Company OS, Network or pilot roles", "`docs/ai/mindburn-labs-vision-paper.md` for current strategy and `docs/architecture/source-truth.md` for evidence and ownership"],
+        ["HELM strategy, Company Builder, Company OS, Network or pilot roles", "`docs/VISION.md` for where HELM is going, `docs/plans/helm-2027/PLAN.md` for the order of the work and `docs/architecture/source-truth.md` for evidence and ownership"],
         ["Kernel verdicts, receipts, EvidencePacks, conformance", "`helm-ai-kernel`"],
         ['HELM AI OS (legacy name "Paid HELM AI Enterprise") backend/product logic', "`helm-ai-enterprise`, then `svc-helm-control-plane`"],
         ["Console UX", "`app-helm-console`; backend truth from `svc-helm-control-plane`"],
