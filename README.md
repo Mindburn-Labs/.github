@@ -20,7 +20,7 @@ Internal repositories: none.
 
 ## Source Truth
 
-Repository inventory does not prove production readiness. When there is a conflict, use this precedence:
+To resolve conflicting records, check these sources in order:
 
 1. Source code and route registries.
 2. Generated contracts and SDKs.
